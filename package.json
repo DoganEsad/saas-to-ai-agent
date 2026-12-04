@@ -1,0 +1,1 @@
+{"name":"saas-to-ai-agent","private":true,"type":"module","dependencies":{"@anthropic-ai/sdk":"^1.17.0","@modelcontextprotocol/sdk":"^1.32.2","zod":"^4.6.7"}}

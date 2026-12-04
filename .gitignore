@@ -1,0 +1,10 @@
+# secrets
+.env
+# dependencies
+node_modules/
+# generated when you run the steps
+step4-rag/index.json
+step5-safe-actions/campaigns.json
+step8-evals-and-cost/results/
+step8-evals-and-cost/blind/
+*.tmp.*
